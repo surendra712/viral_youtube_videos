@@ -1,0 +1,5 @@
+{
+  "name": "ViralFlow Architect",
+  "description": "An AI-powered assistant to design, visualize, and generate prompts for building autonomous viral video n8n workflows. Includes a Veo video generation preview.",
+  "requestFramePermissions": []
+}
